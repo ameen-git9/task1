@@ -1,0 +1,53 @@
+*{
+    padding: 5px;
+    }
+
+body {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      background: url("https://t3.ftcdn.net/jpg/02/99/83/66/360_F_299836672_LcyxCDANK4C58SFuxnnPygNMJqoQIpbT.jpg") no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+    }
+
+h1  {
+      text-align: center;
+      color: white;
+    }
+
+
+h4  {
+      text-align: center;
+      color: gray;
+    }
+
+
+label{
+     float: right;
+     
+    }
+
+table{
+      margin-left: 100px;
+}
+
+.container {
+      background-color: white;
+      width: 80%;
+      margin-left: 141px;
+      border-radius: 15px;
+      
+    }
+
+#submit{
+    color:aliceblue;
+    background-color: rgb(13, 110, 253);
+    margin: 0px 48%;
+    border-radius: 3px
+     }
+
+#submit:hover{
+      background-color: aqua;
+}  
+
+

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="task1.css">
+</head>
+<body>
+  <h1>SURVEY FORM</h1>
+  <div class="container">
+    
+    <h4>Let us know how we can improve</h4>
+
+    <form action="">
+      <table>
+        <tr>
+          <td><label for="">Name: </label></td>
+          <td><input type="text" placeholder="Enter your name" required></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email: </label></td>
+          <td><input type="email" placeholder="Enter your Email" required></td>
+        </tr>
+        <tr>
+          <td><label for="age">Age: </label></td>
+          <td><input type="number" placeholder="Age" required></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><input type="file"></td>
+        </tr>
+        <tr>
+          <td><label for="">Which option best describes your current role?</label></td>
+          <td>
+           <select >
+            <option value="">Student</option>
+            <option value="">Full time job</option>
+            <option value="">Other</option>
+           </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">How likely is that you would recommended this program to a friend?</label></td>
+          <td>
+            <input type="radio" name="recommended">Definitely <br>
+            <input type="radio" name="recommended">Maybe <br>
+            <input type="radio" name="recommended">Not sure
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">What do you ike most here</label> </td>
+          <td>
+            <select>
+              <option value="">Select an option</option>
+              <option value="">Challenge</option>
+              <option value="">Projects</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">Things that should be improved in the future (Check all that apply)</label></td>
+          <td>
+            <input type="checkbox">Front-end Projects <br>
+            <input type="checkbox">Back-end projects <br> 
+            <input type="checkbox">Data Visualization
+          </td>
+        </tr>
+        <tr>
+          <td><label for="">Any Comments or Suggestions?</label></td>
+          <td><textarea placeholder="Enter your comment here...."></textarea></td>
+        </tr>        
+      </table>
+       <input type="submit" id="submit">
+    </form>
+  </div>
+</body>
+</html>
